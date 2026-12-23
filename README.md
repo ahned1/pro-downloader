@@ -1,6 +1,6 @@
 # Pro Downloader
 
-A video downloader for Windows and Mac, made for video editors and designers. It saves videos from YouTube, TikTok, Instagram, Facebook, X, Vimeo, Snapchat and Google Drive as files that open straight in Premiere Pro, After Effects, DaVinci Resolve and other editing software.
+A video downloader for Windows and Mac, made for video editors and designers. It saves videos from YouTube, TikTok, Instagram, Facebook, X, Vimeo, Snapchat, Pinterest, LinkedIn and Google Drive as files that open straight in Premiere Pro, After Effects, DaVinci Resolve and other editing software.
 
 برنامج تحميل فيديوهات للمونتيرين والمصممين، للويندوز والماك: الفيديو بينزل جاهز يشتغل على البريمير والأفتر إفكتس وبرامج المونتاج.
 
